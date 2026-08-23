@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 220px;
+      font-family: Arial, sans-serif;
+      padding: 12px;
+      margin: 0;
+      background: #f9f9f9;
+    }
+    h3 {
+      margin: 0 0 10px 0;
+      font-size: 15px;
+      text-align: center;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 6px;
+      cursor: pointer;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      background: #ffffff;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #eaeaea;
+    }
+    #playBtn {
+      background: #007bff;
+      color: white;
+      border-color: #0069d9;
+    }
+    #playBtn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h3>Screen Reader</h3>
+  <button id="playBtn">🔊 Read Selected / Page</button>
+  <button id="pauseBtn">⏸ Pause / Resume</button>
+  <button id="stopBtn">⏹ Stop</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

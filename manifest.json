@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Screen & Doc Reader",
+  "version": "1.0",
+  "description": "Reads text from web pages aloud using text-to-speech.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
